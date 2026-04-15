@@ -25,11 +25,3 @@ Gosto de:
 
 * **Email:** [**victor_vinicius_aguilera@hotmail.com**](victor_vinicius_aguilera@hotmail.com)
 
-# Competências
-
-**Status** | **Linguagem de Programação** 
--------|-------------------------
-3 ⭐ | C
-2 ⭐ | Python  
-2 ⭐ | HTML
-⭐ | JavaScript
